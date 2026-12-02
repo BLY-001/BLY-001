@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Yusuf 👋
 
-<!--
-**BLY-001/BLY-001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Industrial Chemist learning to code, with a goal of becoming an AI-native full-stack developer.
 
-Here are some ideas to get you started:
+## What I'm doing now
+- Learning Python by building small projects
+- Next: JavaScript, then React and Node.js
+- Using AI tools to write, explain and debug code, then checking the output myself
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- [python-practice](https://github.com/BLY-001/pypra): small Python exercises and mini projects
+
+## Background
+- B.Sc. Industrial Chemistry, University of Ilorin
+- Quality Control Analyst: built Excel tools that automated lab calculations
+- Led IT teams on digital registration systems
+
+## Skills
+Python (beginner) · Excel (advanced) 
+
+## Connect
+[LinkedIn](https://www.linkedin.com/in/yusuf-binlawal-495960197)
